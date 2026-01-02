@@ -14,7 +14,7 @@ This project simulates a High-Frequency Trading (HFT) environment where:
 * **Risk Management:** Real-time P&L tracking and Max Drawdown calculation.
 
 ## 📸 Demo
-*(Note: You can add a screenshot here later)*
+<img width="1201" height="866" alt="Image" src="https://github.com/user-attachments/assets/4c1877eb-3726-49d2-a08f-c85118bbfe66" />
 
 ## ⚙️ How It Works
 The system follows a standard Producer-Consumer architecture:
